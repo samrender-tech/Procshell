@@ -230,6 +230,17 @@ procshell/
 
 ---
 
+## Contributors
+
+ProcShell was built as a two-person project with an even split of the work.
+
+| Contributor | GitHub | Owned |
+|---|---|---|
+| **Samrender Singh Saini** | [@samrender-tech](https://github.com/samrender-tech) | Built-in commands (`builtins.c`), the custom system-call commands and trace mode (`mycommands.c`), signal handling and command dispatch (`helpers.c`), build system |
+| **Vartika Chaudhary** | [@VeeeTech](https://github.com/VeeeTech) | Shell core — start-up and main loop (`main.c`), raw-mode input (`input.c`), parser (`parser.c`), executor with pipes and redirection (`executor.c`), OS commands (`oscommands.c`), history list (`forgettingDLL.c`), the AI assistant (`aiParser.c`, `ai/interface.py`), design diagrams and tests |
+
+---
+
 ## Roadmap
 
 - [ ] Job control: `jobs`, `fg`, `bg` and Ctrl+Z — background jobs can already be paused and resumed with `signal -g <pgid> stop|cont`
