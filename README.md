@@ -23,6 +23,12 @@ Built by **Samrender Singh Saini** and **Vartika Chaudhary** as an Operating Sys
 
 ## Demo
 
+![ProcShell demo: file commands, a pipeline, trace mode, timeit and sysinfo](docs/demo/procshell-demo.gif)
+
+<sub>39-second recording of a real session. [MP4 version](docs/demo/procshell-demo.mp4).</sub>
+
+Trace mode in text form:
+
 ```text
 $ trace on
 trace is ON - showing fork, pipe, exec, wait, signals and stats
